@@ -223,6 +223,7 @@ def send_notice(user: str | None, notice: Notice, summary: str, body: str) -> No
         "--collect",
         "notify-send",
         f"--app-name={NOTIFY_APP_NAME}",
+        "--expire-time=15000",  # 15s
         f"--urgency={notice.urgency}",
         f"--icon={notice.icon}",
         f"--category={notice.category}",
